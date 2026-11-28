@@ -1,0 +1,146 @@
+Issue ID,Issue Type,Summary,Description,Priority,Labels,Story Points,Parent
+1,Epic,EP-1: Client Onboarding,"Standard, visible onboarding for new clients. Business requirements: BR-01 to BR-06, BR-16. Requirements package; no system was built. Synthetic project.",Medium,,,
+2,Epic,EP-2: Support Tickets,"Raise, track and resolve support requests with SLA control. Business requirements: BR-07 to BR-10, BR-15. Requirements package; no system was built. Synthetic project.",Medium,,,
+3,Epic,EP-3: Reporting and KPIs,KPI dashboard replacing manual reports. Business requirements: BR-11. Requirements package; no system was built. Synthetic project.,Medium,,,
+4,Epic,EP-4: Access and Governance,"Secure access, audit trail and change control. Business requirements: BR-13, BR-14. Requirements package; no system was built. Synthetic project.",Medium,,,
+5,Story,US-01: Complete the intake form,"As a Client IT Coordinator, I want to complete one online intake form for my company, so that I do not have to send company details by email.
+
+Acceptance criteria:
+AC1. Given I am logged in as a client user, When I open the onboarding page, Then I see the intake form with required fields marked.
+AC2. Given my contract ID matches a record in the CRM, When I enter it, Then company name, service tier and start date are pre-filled and I can review them.
+AC3. Given a required field is empty, When I click Submit, Then the form is not submitted and the missing fields are highlighted with a message.
+AC4. Given I have not finished, When I click Save draft, Then my entries are saved and I can continue later.
+
+Linked: BR-02, BR-16; FR-02, FR-03. Sample sprint: Sprint 1.
+Requirements package; no system was built.",High,Must,5,1
+6,Story,US-02: Upload onboarding documents,"As a Client IT Coordinator, I want to upload the required documents in the portal, so that nothing has to be sent by email.
+
+Acceptance criteria:
+AC1. Given a required document is listed, When I upload an allowed file within the size limit, Then it appears in the document list with name, type and upload date.
+AC2. Given a file type is not allowed or the file is too large, When I upload it, Then it is rejected with a clear message.
+AC3. Given required documents are missing, When I submit the intake form, Then I see which documents are missing.
+AC4. Given a document is uploaded, When the Delivery Manager opens the client record, Then they can open it.
+
+Linked: BR-02; FR-04. Sample sprint: Sprint 1.
+Requirements package; no system was built.",High,Must,3,1
+7,Story,US-03: View one central client record,"As a Delivery Manager, I want one client record holding details, contacts, documents and onboarding status, so that I do not have to search email and spreadsheets.
+
+Acceptance criteria:
+AC1. Given a client has submitted the intake form, When I open the client record, Then I see company details, contacts, contract summary and documents on one page.
+AC2. Given I am a client user, When I open client data, Then I see only my own company's record.
+AC3. Given I update a detail, When I save, Then the change date and user are recorded.
+
+Linked: BR-01; FR-01, FR-21, FR-22. Sample sprint: Sprint 1.
+Requirements package; no system was built.",High,Must,3,1
+8,Story,US-04: Create the onboarding checklist automatically,"As a Delivery Manager, I want a standard checklist created when a client record is created, so that every onboarding follows the same steps.
+
+Acceptance criteria:
+AC1. Given a new client record with a service tier, When it is saved, Then the checklist for that tier is created with tasks, owners and due dates.
+AC2. Given a task has no owner, When I try to mark it Done, Then the system blocks it and asks for an owner.
+AC3. Given I mark a task Done with an owner, When I save, Then the completion date is recorded.
+
+Linked: BR-03; FR-05, FR-06. Sample sprint: Sprint 1.
+Requirements package; no system was built.",High,Must,5,1
+9,Story,US-05: See onboarding progress,"As a Client IT Coordinator, I want to see onboarding progress and pending tasks online, so that I do not have to ask for updates by email or phone.
+
+Acceptance criteria:
+AC1. Given my onboarding has 10 tasks and 4 are Done, When I open the progress page, Then I see 40% complete.
+AC2. Given tasks are pending for me, When I open the progress page, Then they are listed with due dates.
+AC3. Given the delivery team updates a task, When I refresh the page, Then the new status is shown.
+
+Linked: BR-05; FR-07. Sample sprint: Sprint 1.
+Requirements package; no system was built.",High,Must,3,1
+10,Story,US-06: Send automatic reminders,"As a Delivery Manager, I want automatic reminders sent to clients for pending tasks, so that I do not have to chase clients by email or phone.
+
+Acceptance criteria:
+AC1. Given a client task is due in 2 days (configurable), When the daily check runs, Then a reminder email is sent to the client contact.
+AC2. Given a task is overdue, When the daily check runs, Then a reminder is sent and the task is flagged Overdue to me.
+AC3. Given a task is Done, When the daily check runs, Then no reminder is sent.
+
+Linked: BR-04; FR-08. Sample sprint: Backlog.
+Requirements package; no system was built.",Medium,Should,3,1
+11,Story,US-07: Complete the sales handover task,"As a Account Manager, I want to complete a handover task in the portal, so that delivery has all contract details from day one.
+
+Acceptance criteria:
+AC1. Given a contract is signed, When I open the handover task, Then scope, key contacts, service tier and special terms are required.
+AC2. Given a required handover field is empty, When I click Complete, Then the handover is not completed and the field is highlighted.
+AC3. Given the handover is completed, When the Delivery Manager opens the client record, Then the handover details are visible and onboarding tasks can start.
+
+Linked: BR-06; FR-09. Sample sprint: Backlog.
+Requirements package; no system was built.",Medium,Should,2,1
+12,Story,US-08: Raise a support ticket,"As a Client user, I want to raise a ticket with category, priority and affected service, so that the service desk has complete information the first time.
+
+Acceptance criteria:
+AC1. Given I am logged in, When I open Raise ticket, Then category, priority, affected service, subject and description are required.
+AC2. Given all required fields are filled, When I submit, Then a ticket is created and I see a confirmation with its reference number.
+AC3. Given a required field is missing, When I submit, Then no ticket is created and the missing field is highlighted.
+AC4. Given I add an allowed attachment, When I submit, Then it is attached to the ticket.
+
+Linked: BR-07; FR-10, FR-11. Sample sprint: Sprint 2.
+Requirements package; no system was built.",High,Must,5,2
+13,Story,US-09: See ticket status and reference number,"As a Client user, I want to see my tickets and their status online, so that I do not have to call or email for updates.
+
+Acceptance criteria:
+AC1. Given I have raised tickets, When I open My tickets, Then I see reference number, subject, priority, status and last update.
+AC2. Given I enter a valid reference number in search, When I search, Then I see that ticket.
+AC3. Given a ticket belongs to another company, When I try to open it by its number, Then access is denied.
+
+Linked: BR-08; FR-11, FR-12. Sample sprint: Sprint 2.
+Requirements package; no system was built.",High,Must,3,2
+14,Story,US-10: Get an email when ticket status changes,"As a Client user, I want an email when my ticket status changes, so that I know progress without checking the portal.
+
+Acceptance criteria:
+AC1. Given a ticket changes status, When the change is saved, Then an email is sent to the requester with the reference number, old status and new status.
+AC2. Given an agent adds an internal note and the status does not change, When the note is saved, Then no email is sent.
+AC3. Given an email cannot be delivered, When the system tries to send it, Then the failure is logged for support review.
+
+Linked: BR-09; FR-13. Sample sprint: Backlog.
+Requirements package; no system was built.",Medium,Should,3,2
+15,Story,US-11: Show portal tickets in the existing ticketing tool,"As a Service Desk Agent, I want portal tickets to appear in my existing ticketing tool queue, so that I work in one place.
+
+Acceptance criteria:
+AC1. Given a ticket is created in the portal, When it is saved, Then a matching ticket with the same reference number is created in the ticketing tool.
+AC2. Given an agent changes the status in the ticketing tool, When the sync runs, Then the portal shows the new status.
+AC3. Given the ticketing tool is unavailable, When a client submits a ticket, Then it is saved as Pending sync and sent when the tool is available again.
+
+Linked: BR-15; FR-14. Sample sprint: Sprint 2.
+Requirements package; no system was built.",High,Must,5,2
+16,Story,US-12: Apply priority rules and an SLA timer,"As a Service Desk Team Lead, I want priority rules and an SLA timer on every ticket, so that SLA tracking is consistent.
+
+Acceptance criteria:
+AC1. Given a ticket with priority High for a client, When it is created, Then response and resolution timers start using that client's SLA policy.
+AC2. Given the status changes to Waiting for client, When it is saved, Then the SLA timer pauses until the status changes again.
+AC3. Given the elapsed share of SLA time reaches the warning level, When the timer updates, Then the ticket is flagged SLA at risk.
+AC4. Given the SLA time is exceeded, When the timer updates, Then the ticket is flagged SLA breached.
+
+Linked: BR-10; FR-15, FR-16. Sample sprint: Sprint 2.
+Requirements package; no system was built.",High,Must,5,2
+17,Story,US-13: View the KPI dashboard,"As a Head of Operations, I want a KPI dashboard of onboarding and support performance, so that I do not have to wait for manual reports.
+
+Acceptance criteria:
+AC1. Given tickets and onboardings exist, When I open the dashboard for a date range, Then I see the KPIs defined in section 7 of the FRD.
+AC2. Given I filter by client or priority, When I apply the filter, Then all KPIs recalculate for that filter.
+AC3. Given I click Export, When I confirm, Then the displayed table downloads as a CSV file.
+AC4. Given no data exists for the range, When I open the dashboard, Then it shows 'No data for selected period' with no error.
+
+Linked: BR-11; FR-17, FR-18, FR-19. Sample sprint: Sprint 2.
+Requirements package; no system was built.",High,Must,8,3
+18,Story,US-14: Log in securely with role-based access,"As a Security and Compliance Officer, I want users to log in with multi-factor authentication and see only data allowed for their role and company, so that client data is protected.
+
+Acceptance criteria:
+AC1. Given I enter a valid email and password, When I log in, Then I am asked for a second factor before I get access.
+AC2. Given the second factor is wrong, When I submit it, Then access is denied and the attempt is logged.
+AC3. Given I am a client user, When I open any page, Then I see only my own company's data.
+AC4. Given a key action happens (login, status change, document download), When it completes, Then it is recorded with user, time and action.
+
+Linked: BR-14; FR-20, FR-21, FR-22. Sample sprint: Sprint 1.
+Requirements package; no system was built.",High,Must,8,4
+19,Story,US-15: Log and track change requests,"As a Delivery Manager, I want to log and track change requests raised during onboarding, so that scope changes are not lost in email.
+
+Acceptance criteria:
+AC1. Given I raise a change request, When I save, Then requester, reason and impact note are required and the status is Submitted.
+AC2. Given a request is Submitted, When the sponsor approves or rejects it, Then the decision, date and decision-maker are recorded.
+AC3. Given I open the change list, When I filter by status, Then only matching requests are shown.
+
+Linked: BR-13; FR-23. Sample sprint: Backlog.
+Requirements package; no system was built.",Medium,Should,5,4

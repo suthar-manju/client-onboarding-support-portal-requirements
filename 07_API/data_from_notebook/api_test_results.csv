@@ -1,0 +1,7 @@
+Test,Method,Path,Expected,Got,Result
+Create client,POST,/clients,201,201,PASS
+Get client,GET,/clients/1,200,200,PASS
+Create ticket,POST,/tickets,201,201,PASS
+List tickets,GET,/tickets?client_id=1&status=New,200,200,PASS
+Update ticket,PATCH,/tickets/13,200,200,PASS
+SLA report,GET,/reports/sla?month=2026-10,200,200,PASS

@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="880" viewBox="0 0 1280 880"><defs><marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#888"/></marker></defs><rect width="1280" height="880" fill="#ffffff"/><text x="20" y="28" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1f3864" text-anchor="start" >Screen 3: Onboarding intake form</text>
+<rect x="20" y="44" width="940" height="796" rx="6" fill="#ffffff" stroke="#9aa5b8" stroke-width="1.5"/>
+<text x="20" y="866" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="normal" fill="#777" text-anchor="start" >Low-fidelity wireframe v1.0 | all names and values are synthetic placeholders | requirements package; no system was built</text>
+<rect x="20" y="44" width="940" height="56" rx="0" fill="#eef1f6" stroke="#9aa5b8" stroke-width="1.2"/>
+<rect x="34" y="56" width="32" height="32" rx="4" fill="#cfd6e4" stroke="#8a96ad" stroke-width="1"/>
+<text x="76" y="77" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f3864" text-anchor="start" >Northbridge Client Hub</text>
+<text x="300" y="77" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#555" text-anchor="start" >Dashboard</text>
+<text x="403.5" y="77" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f3864" text-anchor="start" >Onboarding</text>
+<line x1="403.5" y1="86" x2="478.5" y2="86" stroke="#3b5b92" stroke-width="3"/>
+<text x="514.5" y="77" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#555" text-anchor="start" >Tickets</text>
+<rect x="770" y="57" width="175" height="30" rx="15" fill="#ffffff" stroke="#9aa5b8" stroke-width="1"/>
+<text x="858" y="77" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#444" text-anchor="middle" >Client user ▾</text>
+<text x="40" y="128" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f3864" text-anchor="start" >Onboarding: company details</text>
+<text x="40" y="148" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#777" text-anchor="start" >Fields marked * are required. You can save a draft and come back later.</text>
+<text x="40" y="186" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#444" text-anchor="start" >Contract ID *</text>
+<rect x="40" y="192" width="300" height="34" rx="4" fill="#ffffff" stroke="#888" stroke-width="1.2"/>
+<text x="50" y="214" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="start" >NCH-C-0042</text>
+<rect x="352" y="192" width="90" height="34" rx="5" fill="#ffffff" stroke="#3b5b92" stroke-width="1.4"/>
+<text x="397.0" y="214.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#3b5b92" text-anchor="middle" >Look up</text>
+<rect x="456" y="198" width="140" height="20" rx="10" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="526.0" y="212" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#222" text-anchor="middle" >Pre-filled from CRM</text>
+<circle cx="27" cy="168" r="11" fill="#d9534f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="27" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" >1</text>
+<text x="40" y="262" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#444" text-anchor="start" >Company legal name *</text>
+<rect x="40" y="268" width="420" height="34" rx="4" fill="#ffffff" stroke="#888" stroke-width="1.2"/>
+<text x="50" y="290" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="start" >Sample Client Co</text>
+<text x="500" y="262" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#444" text-anchor="start" >Service tier *</text>
+<rect x="500" y="268" width="420" height="34" rx="4" fill="#ffffff" stroke="#888" stroke-width="1.2"/>
+<text x="510" y="290" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="start" >Standard</text>
+<text x="902" y="290" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#555" text-anchor="middle" >▾</text>
+<text x="40" y="338" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#444" text-anchor="start" >Industry *</text>
+<rect x="40" y="344" width="420" height="34" rx="4" fill="#ffffff" stroke="#888" stroke-width="1.2"/>
+<text x="50" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#999" text-anchor="start" >Select industry</text>
+<text x="442" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#555" text-anchor="middle" >▾</text>
+<text x="500" y="338" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#444" text-anchor="start" >Primary contact name *</text>
+<rect x="500" y="344" width="420" height="34" rx="4" fill="#ffffff" stroke="#888" stroke-width="1.2"/>
+<text x="510" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#999" text-anchor="start" >[Full name]</text>
+<text x="40" y="414" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#444" text-anchor="start" >Company address *</text>
+<rect x="40" y="420" width="420" height="34" rx="4" fill="#ffffff" stroke="#888" stroke-width="1.2"/>
+<text x="50" y="442" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#999" text-anchor="start" >[Street, city, postcode]</text>
+<text x="500" y="414" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#444" text-anchor="start" >Primary contact email *</text>
+<rect x="500" y="420" width="420" height="34" rx="4" fill="#ffffff" stroke="#c0392b" stroke-width="1.6"/>
+<text x="510" y="442" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="start" >name@</text>
+<text x="500" y="469" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#c0392b" text-anchor="start" >Enter a valid email address.</text>
+<text x="40" y="490" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#444" text-anchor="start" >Number of users to support *</text>
+<rect x="40" y="496" width="420" height="34" rx="4" fill="#ffffff" stroke="#c0392b" stroke-width="1.6"/>
+<text x="50" y="518" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#222" text-anchor="start" >0</text>
+<text x="40" y="545" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#c0392b" text-anchor="start" >Enter a whole number greater than 0.</text>
+<text x="500" y="490" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#444" text-anchor="start" >Primary contact phone</text>
+<rect x="500" y="496" width="420" height="34" rx="4" fill="#ffffff" stroke="#888" stroke-width="1.2"/>
+<text x="510" y="518" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#999" text-anchor="start" >+00 00000 00000</text>
+<circle cx="27" cy="244" r="11" fill="#d9534f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="27" y="248" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" >2</text>
+<circle cx="487" cy="396" r="11" fill="#d9534f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="487" y="400" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" >3</text>
+<text x="40" y="580" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#444" text-anchor="start" >Required services *</text>
+<rect x="40" y="590" width="16" height="16" rx="3" fill="#3b5b92" stroke="#666" stroke-width="1.2"/>
+<text x="48" y="603" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" >✓</text>
+<text x="64" y="603" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start" >Application support</text>
+<rect x="215" y="590" width="16" height="16" rx="3" fill="#ffffff" stroke="#666" stroke-width="1.2"/>
+<text x="239" y="603" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start" >Cloud migration</text>
+<rect x="360" y="590" width="16" height="16" rx="3" fill="#3b5b92" stroke="#666" stroke-width="1.2"/>
+<text x="368" y="603" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" >✓</text>
+<text x="384" y="603" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start" >Managed services</text>
+<text x="500" y="580" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#444" text-anchor="start" >Preferred go-live date *</text>
+<rect x="500" y="586" width="200" height="30" rx="4" fill="#ffffff" stroke="#888" stroke-width="1.2"/>
+<text x="510" y="606" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#999" text-anchor="start" >DD / MM / YYYY</text>
+<text x="40" y="654" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f3864" text-anchor="start" >Documents</text>
+<rect x="40" y="666" width="540" height="96" rx="5" fill="#f7f8fa" stroke="#c4cad6" stroke-width="1"/>
+<text x="54" y="692" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start" >Signed contract</text>
+<rect x="300" y="678" width="170" height="20" rx="10" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="385.0" y="692" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#222" text-anchor="middle" >Uploaded: contract.pdf</text>
+<text x="54" y="734" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start" >Network diagram</text>
+<rect x="300" y="720" width="70" height="20" rx="10" fill="#f8cecc" stroke="#b85450" stroke-width="1"/>
+<text x="335.0" y="734" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#222" text-anchor="middle" >Missing</text>
+<rect x="480" y="718" width="90" height="26" rx="5" fill="#ffffff" stroke="#3b5b92" stroke-width="1.4"/>
+<text x="525.0" y="736.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#3b5b92" text-anchor="middle" >Upload</text>
+<rect x="600" y="666" width="320" height="96" rx="6" fill="#ffffff" stroke="#9aa5b8" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="760" y="706" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#666" text-anchor="middle" >Drag a file here or Browse</text>
+<text x="760" y="728" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#999" text-anchor="middle" >PDF, DOCX, XLSX, PNG, JPG</text>
+<circle cx="27" cy="656" r="11" fill="#d9534f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="27" y="660" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" >4</text>
+<rect x="40" y="786" width="130" height="38" rx="5" fill="#ffffff" stroke="#3b5b92" stroke-width="1.4"/>
+<text x="105.0" y="810.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#3b5b92" text-anchor="middle" >Save draft</text>
+<rect x="184" y="786" width="130" height="38" rx="5" fill="#3b5b92" stroke="#3b5b92" stroke-width="1.4"/>
+<text x="249.0" y="810.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" >Submit</text>
+<circle cx="27" cy="788" r="11" fill="#d9534f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="27" y="792" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" >5</text>
+<rect x="975" y="44" width="285" height="796" rx="6" fill="#fafafa" stroke="#d0d0d0" stroke-width="1"/>
+<text x="989" y="70" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f3864" text-anchor="start" >Annotations</text>
+<circle cx="997" cy="94" r="10" fill="#d9534f"/>
+<text x="997" y="98" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle" >1</text>
+<text x="1015" y="98" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222" text-anchor="start" >Contract ID look-up</text>
+<text x="1015" y="114" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#555" text-anchor="start" >FR-02, BR-16, US-01 (AC2). Pre-fills</text>
+<text x="1015" y="128" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#555" text-anchor="start" >company, tier and start date.</text>
+<circle cx="997" cy="150" r="10" fill="#d9534f"/>
+<text x="997" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle" >2</text>
+<text x="1015" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222" text-anchor="start" >Required fields and checks</text>
+<text x="1015" y="170" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#555" text-anchor="start" >FR-03, US-01 (AC3). Required marked</text>
+<text x="1015" y="184" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#555" text-anchor="start" >with *; errors shown under the</text>
+<text x="1015" y="198" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#555" text-anchor="start" >field.</text>
+<circle cx="997" cy="220" r="10" fill="#d9534f"/>
+<text x="997" y="224" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle" >3</text>
+<text x="1015" y="224" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222" text-anchor="start" >Email format error</text>
+<text x="1015" y="240" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#555" text-anchor="start" >FR-03, section 6.1 of FRD. Valid</text>
+<text x="1015" y="254" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#555" text-anchor="start" >email format enforced.</text>
+<circle cx="997" cy="276" r="10" fill="#d9534f"/>
+<text x="997" y="280" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle" >4</text>
+<text x="1015" y="280" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222" text-anchor="start" >Document list and upload</text>
+<text x="1015" y="296" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#555" text-anchor="start" >FR-04, US-02. Shows what is uploaded</text>
+<text x="1015" y="310" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#555" text-anchor="start" >and what is missing; bad files are</text>
+<text x="1015" y="324" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#555" text-anchor="start" >rejected.</text>
+<circle cx="997" cy="346" r="10" fill="#d9534f"/>
+<text x="997" y="350" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle" >5</text>
+<text x="1015" y="350" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222" text-anchor="start" >Save draft / Submit</text>
+<text x="1015" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#555" text-anchor="start" >FR-03, US-01 (AC3, AC4). Submit is</text>
+<text x="1015" y="380" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#555" text-anchor="start" >blocked until required items pass.</text></svg>

@@ -1,0 +1,936 @@
+openapi: 3.0.3
+info:
+  title: Northbridge Client Hub API (design only)
+  version: 1.0.0
+  description: API DESIGN for a requirements package. No system was built. All companies, people and data are synthetic
+    and fictional. The mock server returns fixed example responses only; it does not store anything or check rules.
+servers:
+- url: https://{mockId}.mock.pstmn.io
+  description: Postman mock server (paste your own mock id)
+  variables:
+    mockId:
+      default: replace-me
+tags:
+- name: Clients
+- name: Tickets
+- name: Reports
+security:
+- bearerAuth: []
+paths:
+  /clients:
+    post:
+      operationId: createClient
+      summary: Register a new client (intake form submit)
+      tags:
+      - Clients
+      security:
+      - bearerAuth: []
+      x-requirements:
+        FR:
+        - FR-02
+        - FR-03
+        user_story:
+        - US-01
+        business_requirement:
+        - BR-02
+        - BR-16
+        wireframe: Screen 3 (Onboarding intake form)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ClientCreate'
+            example:
+              company_name: Example Client Pvt Ltd
+              industry: Retail
+              address: Synthetic address, Pune
+              contract_id: NCH-C-0001
+              service_tier: Standard
+              contract_signed_date: '2026-03-02'
+              users_to_support: 120
+              required_services: Application support, Managed services
+              preferred_go_live_date: '2026-04-15'
+              working_hours: Mon-Fri 09:00-18:00 IST
+              existing_tools: Email only
+      responses:
+        '201':
+          description: Client created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Client'
+              example:
+                client_id: 1
+                contract_id: NCH-C-0001
+                company_name: Example Client Pvt Ltd
+                industry: Retail
+                address: Synthetic address, Pune
+                service_tier: Standard
+                contract_signed_date: '2026-03-02'
+                go_live_date: null
+                status: Onboarding
+                users_to_support: 120
+                required_services: Application support, Managed services
+                preferred_go_live_date: '2026-04-15'
+                working_hours: Mon-Fri 09:00-18:00 IST
+                existing_tools: Email only
+                created_at: '2026-03-02 10:15:00'
+        '400':
+          description: 'Bad request: a field is missing or in the wrong format'
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error:
+                  code: VALIDATION_ERROR
+                  message: The request is not valid.
+                  details:
+                  - field: subject
+                    issue: must be 120 characters or fewer
+        '401':
+          description: Not signed in or the token has expired
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error:
+                  code: UNAUTHENTICATED
+                  message: Sign in again.
+                  details: []
+        '403':
+          description: Signed in, but not allowed (BRU-03 company-level separation)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error:
+                  code: FORBIDDEN
+                  message: You cannot access another company's data.
+                  details: []
+        '409':
+          description: Duplicate record
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error:
+                  code: CONFLICT
+                  message: A client with this contract id already exists.
+                  details: []
+        '422':
+          description: Business rule broken
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error:
+                  code: RULE_VIOLATION
+                  message: The status change is not allowed.
+                  details:
+                  - field: status
+                    issue: Closed tickets cannot be reopened
+  /clients/{clientId}:
+    get:
+      operationId: getClient
+      summary: Get one client
+      tags:
+      - Clients
+      security:
+      - bearerAuth: []
+      x-requirements:
+        FR:
+        - FR-01
+        - FR-21
+        user_story:
+        - US-03
+        business_requirement:
+        - BR-01
+        wireframe: Screen 2 (Client dashboard) shows part of this data
+      parameters:
+      - name: clientId
+        in: path
+        required: true
+        schema:
+          type: integer
+        example: 1
+      responses:
+        '200':
+          description: The client
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Client'
+              example:
+                client_id: 1
+                contract_id: NCH-C-0001
+                company_name: Example Client Pvt Ltd
+                industry: Retail
+                address: Synthetic address, Pune
+                service_tier: Standard
+                contract_signed_date: '2026-03-02'
+                go_live_date: null
+                status: Onboarding
+                users_to_support: 120
+                required_services: Application support, Managed services
+                preferred_go_live_date: '2026-04-15'
+                working_hours: Mon-Fri 09:00-18:00 IST
+                existing_tools: Email only
+                created_at: '2026-03-02 10:15:00'
+        '401':
+          description: Not signed in or the token has expired
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error:
+                  code: UNAUTHENTICATED
+                  message: Sign in again.
+                  details: []
+        '403':
+          description: Signed in, but not allowed (BRU-03 company-level separation)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error:
+                  code: FORBIDDEN
+                  message: You cannot access another company's data.
+                  details: []
+        '404':
+          description: Record not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error:
+                  code: NOT_FOUND
+                  message: No record with that id.
+                  details: []
+  /tickets:
+    post:
+      operationId: createTicket
+      summary: Raise a support ticket
+      tags:
+      - Tickets
+      security:
+      - bearerAuth: []
+      x-requirements:
+        FR:
+        - FR-10
+        - FR-11
+        - FR-15
+        user_story:
+        - US-08
+        - US-12
+        business_requirement:
+        - BR-07
+        - BR-08
+        - BR-10
+        wireframe: Screen 4 (Raise a support ticket)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/TicketCreate'
+            example:
+              client_id: 1
+              contact_id: 2
+              category: Incident
+              priority: High
+              service: Managed services
+              subject: Alerts not reaching the shared mailbox
+              description: Synthetic example description.
+              created_via: Portal
+      responses:
+        '201':
+          description: Ticket created; SLA due time calculated from the client's policy
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Ticket'
+              example:
+                ticket_id: 13
+                reference_no: NCH-T-000013
+                client_id: 1
+                contact_id: 2
+                category: Incident
+                priority: High
+                service: Managed services
+                subject: Alerts not reaching the shared mailbox
+                description: Synthetic example description.
+                status: New
+                created_via: Portal
+                created_at: '2026-11-05 09:12:00'
+                first_response_at: null
+                resolved_at: null
+                sla_resolution_due_at: '2026-11-05 17:12:00'
+                csat_rating: null
+                assigned_agent_id: null
+        '400':
+          description: 'Bad request: a field is missing or in the wrong format'
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error:
+                  code: VALIDATION_ERROR
+                  message: The request is not valid.
+                  details:
+                  - field: subject
+                    issue: must be 120 characters or fewer
+        '401':
+          description: Not signed in or the token has expired
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error:
+                  code: UNAUTHENTICATED
+                  message: Sign in again.
+                  details: []
+        '403':
+          description: Signed in, but not allowed (BRU-03 company-level separation)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error:
+                  code: FORBIDDEN
+                  message: You cannot access another company's data.
+                  details: []
+        '422':
+          description: Business rule broken
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error:
+                  code: RULE_VIOLATION
+                  message: The status change is not allowed.
+                  details:
+                  - field: status
+                    issue: Closed tickets cannot be reopened
+    get:
+      operationId: listTickets
+      summary: List and search tickets (always limited to the caller's company)
+      tags:
+      - Tickets
+      security:
+      - bearerAuth: []
+      x-requirements:
+        FR:
+        - FR-12
+        - FR-21
+        user_story:
+        - US-09
+        business_requirement:
+        - BR-08
+        wireframe: Screen 5 (My tickets and status)
+      parameters:
+      - name: client_id
+        in: query
+        schema:
+          type: integer
+        example: 1
+      - name: status
+        in: query
+        schema:
+          type: string
+          enum:
+          - New
+          - In progress
+          - Waiting for client
+          - Resolved
+          - Closed
+        example: New
+      - name: reference_no
+        in: query
+        schema:
+          type: string
+        example: NCH-T-000013
+      - name: page
+        in: query
+        schema:
+          type: integer
+          minimum: 1
+          default: 1
+      - name: page_size
+        in: query
+        schema:
+          type: integer
+          minimum: 1
+          maximum: 100
+          default: 20
+      responses:
+        '200':
+          description: A page of tickets
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TicketPage'
+              example:
+                page: 1
+                page_size: 20
+                total: 1
+                items:
+                - ticket_id: 13
+                  reference_no: NCH-T-000013
+                  client_id: 1
+                  contact_id: 2
+                  category: Incident
+                  priority: High
+                  service: Managed services
+                  subject: Alerts not reaching the shared mailbox
+                  description: Synthetic example description.
+                  status: New
+                  created_via: Portal
+                  created_at: '2026-11-05 09:12:00'
+                  first_response_at: null
+                  resolved_at: null
+                  sla_resolution_due_at: '2026-11-05 17:12:00'
+                  csat_rating: null
+                  assigned_agent_id: null
+        '400':
+          description: 'Bad request: a field is missing or in the wrong format'
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error:
+                  code: VALIDATION_ERROR
+                  message: The request is not valid.
+                  details:
+                  - field: subject
+                    issue: must be 120 characters or fewer
+        '401':
+          description: Not signed in or the token has expired
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error:
+                  code: UNAUTHENTICATED
+                  message: Sign in again.
+                  details: []
+        '403':
+          description: Signed in, but not allowed (BRU-03 company-level separation)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error:
+                  code: FORBIDDEN
+                  message: You cannot access another company's data.
+                  details: []
+  /tickets/{ticketId}:
+    patch:
+      operationId: updateTicket
+      summary: Update ticket status, priority, agent or CSAT rating
+      tags:
+      - Tickets
+      security:
+      - bearerAuth: []
+      x-requirements:
+        FR:
+        - FR-13
+        - FR-16
+        user_story:
+        - US-10
+        - US-12
+        business_requirement:
+        - BR-09
+        - BR-10
+        wireframe: None (staff ticket screen is not wireframed in this release)
+      parameters:
+      - name: ticketId
+        in: path
+        required: true
+        schema:
+          type: integer
+        example: 13
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/TicketUpdate'
+            example:
+              status: In progress
+              assigned_agent_id: 3
+      responses:
+        '200':
+          description: Ticket updated
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Ticket'
+              example:
+                ticket_id: 13
+                reference_no: NCH-T-000013
+                client_id: 1
+                contact_id: 2
+                category: Incident
+                priority: High
+                service: Managed services
+                subject: Alerts not reaching the shared mailbox
+                description: Synthetic example description.
+                status: In progress
+                created_via: Portal
+                created_at: '2026-11-05 09:12:00'
+                first_response_at: '2026-11-05 09:40:00'
+                resolved_at: null
+                sla_resolution_due_at: '2026-11-05 17:12:00'
+                csat_rating: null
+                assigned_agent_id: 3
+        '400':
+          description: 'Bad request: a field is missing or in the wrong format'
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error:
+                  code: VALIDATION_ERROR
+                  message: The request is not valid.
+                  details:
+                  - field: subject
+                    issue: must be 120 characters or fewer
+        '401':
+          description: Not signed in or the token has expired
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error:
+                  code: UNAUTHENTICATED
+                  message: Sign in again.
+                  details: []
+        '403':
+          description: Signed in, but not allowed (BRU-03 company-level separation)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error:
+                  code: FORBIDDEN
+                  message: You cannot access another company's data.
+                  details: []
+        '404':
+          description: Record not found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error:
+                  code: NOT_FOUND
+                  message: No record with that id.
+                  details: []
+        '422':
+          description: Business rule broken
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error:
+                  code: RULE_VIOLATION
+                  message: The status change is not allowed.
+                  details:
+                  - field: status
+                    issue: Closed tickets cannot be reopened
+  /reports/sla:
+    get:
+      operationId: getSlaReport
+      summary: SLA result summary for a period (staff only)
+      tags:
+      - Reports
+      security:
+      - bearerAuth: []
+      x-requirements:
+        FR:
+        - FR-17
+        - FR-18
+        user_story:
+        - US-13
+        business_requirement:
+        - BR-11
+        wireframe: Screen 6 (KPI dashboard, staff view)
+        kpi:
+        - K-05
+      parameters:
+      - name: month
+        in: query
+        required: false
+        schema:
+          type: string
+          pattern: ^\d{4}-\d{2}$
+        example: 2026-10
+      responses:
+        '200':
+          description: SLA summary
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SlaReport'
+              example:
+                period: 2026-10
+                report_time: '2026-11-05 09:00:00'
+                rows:
+                - sla_result: Resolved within SLA
+                  tickets: 20
+                  share_pct: 83.3
+                - sla_result: Resolved late
+                  tickets: 4
+                  share_pct: 16.7
+        '400':
+          description: 'Bad request: a field is missing or in the wrong format'
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error:
+                  code: VALIDATION_ERROR
+                  message: The request is not valid.
+                  details:
+                  - field: subject
+                    issue: must be 120 characters or fewer
+        '401':
+          description: Not signed in or the token has expired
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error:
+                  code: UNAUTHENTICATED
+                  message: Sign in again.
+                  details: []
+        '403':
+          description: Signed in, but not allowed (BRU-03 company-level separation)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+              example:
+                error:
+                  code: FORBIDDEN
+                  message: You cannot access another company's data.
+                  details: []
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+  schemas:
+    Error:
+      type: object
+      required:
+      - error
+      properties:
+        error:
+          type: object
+          required:
+          - code
+          - message
+          properties:
+            code:
+              type: string
+            message:
+              type: string
+            details:
+              type: array
+              items:
+                type: object
+                properties:
+                  field:
+                    type: string
+                  issue:
+                    type: string
+    ClientCreate:
+      type: object
+      required:
+      - company_name
+      - industry
+      - address
+      - contract_id
+      - service_tier
+      - contract_signed_date
+      properties:
+        company_name:
+          type: string
+          minLength: 1
+        industry:
+          type: string
+        address:
+          type: string
+        contract_id:
+          type: string
+          example: NCH-C-0001
+        service_tier:
+          type: string
+          enum:
+          - Basic
+          - Standard
+          - Premium
+        contract_signed_date:
+          type: string
+          format: date
+        users_to_support:
+          type: integer
+          minimum: 1
+        required_services:
+          type: string
+        preferred_go_live_date:
+          type: string
+          format: date
+        working_hours:
+          type: string
+        existing_tools:
+          type: string
+          maxLength: 500
+    Client:
+      type: object
+      required:
+      - client_id
+      - contract_id
+      - company_name
+      - status
+      properties:
+        client_id:
+          type: integer
+        contract_id:
+          type: string
+        company_name:
+          type: string
+        industry:
+          type: string
+        address:
+          type: string
+        service_tier:
+          type: string
+          enum:
+          - Basic
+          - Standard
+          - Premium
+        contract_signed_date:
+          type: string
+          format: date
+        go_live_date:
+          type: string
+          format: date
+          nullable: true
+        status:
+          type: string
+          enum:
+          - Onboarding
+          - Live
+          - Inactive
+        users_to_support:
+          type: integer
+          nullable: true
+        required_services:
+          type: string
+          nullable: true
+        preferred_go_live_date:
+          type: string
+          format: date
+          nullable: true
+        working_hours:
+          type: string
+          nullable: true
+        existing_tools:
+          type: string
+          nullable: true
+        created_at:
+          type: string
+    TicketCreate:
+      type: object
+      required:
+      - client_id
+      - contact_id
+      - category
+      - priority
+      - service
+      - subject
+      - description
+      properties:
+        client_id:
+          type: integer
+        contact_id:
+          type: integer
+        category:
+          type: string
+          enum:
+          - Incident
+          - Service request
+          - Access request
+          - Question
+        priority:
+          type: string
+          enum:
+          - Critical
+          - High
+          - Medium
+          - Low
+        service:
+          type: string
+        subject:
+          type: string
+          maxLength: 120
+        description:
+          type: string
+          maxLength: 2000
+        created_via:
+          type: string
+          enum:
+          - Portal
+          - Email
+          - Phone
+          default: Portal
+    Ticket:
+      type: object
+      required:
+      - ticket_id
+      - reference_no
+      - client_id
+      - status
+      - priority
+      properties:
+        ticket_id:
+          type: integer
+        reference_no:
+          type: string
+        client_id:
+          type: integer
+        contact_id:
+          type: integer
+        category:
+          type: string
+        priority:
+          type: string
+          enum:
+          - Critical
+          - High
+          - Medium
+          - Low
+        service:
+          type: string
+        subject:
+          type: string
+        description:
+          type: string
+        status:
+          type: string
+          enum:
+          - New
+          - In progress
+          - Waiting for client
+          - Resolved
+          - Closed
+        created_via:
+          type: string
+        created_at:
+          type: string
+        first_response_at:
+          type: string
+          nullable: true
+        resolved_at:
+          type: string
+          nullable: true
+        sla_resolution_due_at:
+          type: string
+          nullable: true
+        csat_rating:
+          type: integer
+          minimum: 1
+          maximum: 5
+          nullable: true
+        assigned_agent_id:
+          type: integer
+          nullable: true
+    TicketUpdate:
+      type: object
+      minProperties: 1
+      properties:
+        status:
+          type: string
+          enum:
+          - New
+          - In progress
+          - Waiting for client
+          - Resolved
+          - Closed
+        priority:
+          type: string
+          enum:
+          - Critical
+          - High
+          - Medium
+          - Low
+        assigned_agent_id:
+          type: integer
+        csat_rating:
+          type: integer
+          minimum: 1
+          maximum: 5
+    TicketPage:
+      type: object
+      required:
+      - items
+      properties:
+        page:
+          type: integer
+        page_size:
+          type: integer
+        total:
+          type: integer
+        items:
+          type: array
+          items:
+            $ref: '#/components/schemas/Ticket'
+    SlaReport:
+      type: object
+      required:
+      - period
+      - rows
+      properties:
+        period:
+          type: string
+        report_time:
+          type: string
+        rows:
+          type: array
+          items:
+            type: object
+            required:
+            - sla_result
+            - tickets
+            properties:
+              sla_result:
+                type: string
+              tickets:
+                type: integer
+              share_pct:
+                type: number

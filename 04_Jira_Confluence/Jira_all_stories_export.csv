@@ -1,0 +1,146 @@
+﻿Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project lead id,Project description,Priority,Resolution,Assignee,Assignee Id,Reporter,Reporter Id,Creator,Creator Id,Created,Updated,Last Viewed,Resolved,Due date,Votes,Labels,Description,Environment,Watchers,Watchers Id,Original estimate,Remaining Estimate,Time Spent,Work Ratio,Σ Original Estimate,Σ Remaining Estimate,Σ Time Spent,Security Level,Attachment,Custom field (Development),Custom field (Issue color),Custom field (Rank),Sprint,Custom field (Start date),Custom field (Story point estimate),Custom field (Team),Custom field (Vulnerability),Parent,Parent key,Parent summary,Status category,Status category changed
+US-15: Log and track change requests,NCH-23,10055,Story,To Do,NCH,Northbridge Client Hub,software,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,Medium,,,,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,03/Nov/26 5:08 PM,03/Nov/26 5:43 PM,,,,0,Should,"As a Delivery Manager, I want to log and track change requests raised during onboarding, so that scope changes are not lost in email.
+
+Acceptance criteria:
+AC1. Given I raise a change request, When I save, Then requester, reason and impact note are required and the status is Submitted.
+AC2. Given a request is Submitted, When the sponsor approves or rejects it, Then the decision, date and decision-maker are recorded.
+AC3. Given I open the change list, When I filter by status, Then only matching requests are shown.
+
+Linked: BR-13; FR-23. Sample sprint: Backlog.
+Requirements package; no system was built.",,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,,,,,,,,,{},,0|i0005p:,,,5.0,,,10036,NCH-4,Access and Governance,To Do,03/Nov/26 5:08 PM
+US-14: Log in securely with role-based access,NCH-22,10054,Story,To Do,NCH,Northbridge Client Hub,software,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,High,,,,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,03/Nov/26 5:08 PM,05/Nov/26 1:18 PM,05/Nov/26 1:03 PM,,,0,Must,"As a Security and Compliance Officer, I want users to log in with multi-factor authentication and see only data allowed for their role and company, so that client data is protected.
+
+Acceptance criteria:
+AC1. Given I enter a valid email and password, When I log in, Then I am asked for a second factor before I get access.
+AC2. Given the second factor is wrong, When I submit it, Then access is denied and the attempt is logged.
+AC3. Given I am a client user, When I open any page, Then I see only my own company's data.
+AC4. Given a key action happens (login, status change, document download), When it completes, Then it is recorded with user, time and action.
+
+Linked: BR-14; FR-20, FR-21, FR-22. Sample sprint: Sprint 1.
+Requirements package; no system was built.",,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,,,,,,,,05/Nov/26 1:18 PM;b9c764de-8369-411b-b771-d5654c0f56d3;Screen1_Login_MFA.png;https://manjusuthar.atlassian.net/rest/api/3/attachment/content/10000,{},,0|i0003n:,NCH Sprint 1 (sample plan),,8.0,,,10036,NCH-4,Access and Governance,To Do,03/Nov/26 5:08 PM
+US-13: View the KPI dashboard,NCH-21,10053,Story,To Do,NCH,Northbridge Client Hub,software,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,High,,,,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,03/Nov/26 5:08 PM,05/Nov/26 1:21 PM,05/Nov/26 1:21 PM,,,0,Must,"As a Head of Operations, I want a KPI dashboard of onboarding and support performance, so that I do not have to wait for manual reports.
+
+Acceptance criteria:
+AC1. Given tickets and onboardings exist, When I open the dashboard for a date range, Then I see the KPIs defined in section 7 of the FRD.
+AC2. Given I filter by client or priority, When I apply the filter, Then all KPIs recalculate for that filter.
+AC3. Given I click Export, When I confirm, Then the displayed table downloads as a CSV file.
+AC4. Given no data exists for the range, When I open the dashboard, Then it shows 'No data for selected period' with no error.
+
+Linked: BR-11; FR-17, FR-18, FR-19. Sample sprint: Sprint 2.
+Requirements package; no system was built.",,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,,,,,,,,05/Nov/26 1:21 PM;b9c764de-8369-411b-b771-d5654c0f56d3;Screen6_KPI_Dashboard.png;https://manjusuthar.atlassian.net/rest/api/3/attachment/content/10008,{},,0|i0004a:v,NCH Sprint 2 (sample plan) 2,,8.0,,,10035,NCH-3,Reporting and KPIs,To Do,03/Nov/26 5:08 PM
+US-12: Apply priority rules and an SLA timer,NCH-20,10052,Story,To Do,NCH,Northbridge Client Hub,software,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,High,,,,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,03/Nov/26 5:08 PM,03/Nov/26 7:02 PM,,,,0,Must,"As a Service Desk Team Lead, I want priority rules and an SLA timer on every ticket, so that SLA tracking is consistent.
+
+Acceptance criteria:
+AC1. Given a ticket with priority High for a client, When it is created, Then response and resolution timers start using that client's SLA policy.
+AC2. Given the status changes to Waiting for client, When it is saved, Then the SLA timer pauses until the status changes again.
+AC3. Given the elapsed share of SLA time reaches the warning level, When the timer updates, Then the ticket is flagged SLA at risk.
+AC4. Given the SLA time is exceeded, When the timer updates, Then the ticket is flagged SLA breached.
+
+Linked: BR-10; FR-15, FR-16. Sample sprint: Sprint 2.
+Requirements package; no system was built.",,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,,,,,,,,,{},,0|i0004a:r,NCH Sprint 2 (sample plan) 2,,5.0,,,10034,NCH-2,Support Tickets,To Do,03/Nov/26 5:08 PM
+US-11: Show portal tickets in the existing ticketing tool,NCH-19,10051,Story,To Do,NCH,Northbridge Client Hub,software,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,High,,,,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,03/Nov/26 5:08 PM,03/Nov/26 7:02 PM,,,,0,Must,"As a Service Desk Agent, I want portal tickets to appear in my existing ticketing tool queue, so that I work in one place.
+
+Acceptance criteria:
+AC1. Given a ticket is created in the portal, When it is saved, Then a matching ticket with the same reference number is created in the ticketing tool.
+AC2. Given an agent changes the status in the ticketing tool, When the sync runs, Then the portal shows the new status.
+AC3. Given the ticketing tool is unavailable, When a client submits a ticket, Then it is saved as Pending sync and sent when the tool is available again.
+
+Linked: BR-15; FR-14. Sample sprint: Sprint 2.
+Requirements package; no system was built.",,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,,,,,,,,,{},,0|i0004a:i,NCH Sprint 2 (sample plan) 2,,5.0,,,10034,NCH-2,Support Tickets,To Do,03/Nov/26 5:08 PM
+US-10: Get an email when ticket status changes,NCH-18,10050,Story,To Do,NCH,Northbridge Client Hub,software,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,Medium,,,,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,03/Nov/26 5:08 PM,05/Nov/26 1:21 PM,05/Nov/26 1:21 PM,,,0,Should,"As a Client user, I want an email when my ticket status changes, so that I know progress without checking the portal.
+
+Acceptance criteria:
+AC1. Given a ticket changes status, When the change is saved, Then an email is sent to the requester with the reference number, old status and new status.
+AC2. Given an agent adds an internal note and the status does not change, When the note is saved, Then no email is sent.
+AC3. Given an email cannot be delivered, When the system tries to send it, Then the failure is logged for support review.
+
+Linked: BR-09; FR-13. Sample sprint: Backlog.
+Requirements package; no system was built.",,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,,,,,,,,05/Nov/26 1:21 PM;b9c764de-8369-411b-b771-d5654c0f56d3;Screen5_My_Tickets.png;https://manjusuthar.atlassian.net/rest/api/3/attachment/content/10007,{},,0|i0004b:,,,3.0,,,10034,NCH-2,Support Tickets,To Do,03/Nov/26 5:08 PM
+US-09: See ticket status and reference number,NCH-17,10049,Story,To Do,NCH,Northbridge Client Hub,software,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,High,,,,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,03/Nov/26 5:08 PM,05/Nov/26 1:21 PM,05/Nov/26 1:21 PM,,,0,Must,"As a Client user, I want to see my tickets and their status online, so that I do not have to call or email for updates.
+
+Acceptance criteria:
+AC1. Given I have raised tickets, When I open My tickets, Then I see reference number, subject, priority, status and last update.
+AC2. Given I enter a valid reference number in search, When I search, Then I see that ticket.
+AC3. Given a ticket belongs to another company, When I try to open it by its number, Then access is denied.
+
+Linked: BR-08; FR-11, FR-12. Sample sprint: Sprint 2.
+Requirements package; no system was built.",,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,,,,,,,,05/Nov/26 1:21 PM;b9c764de-8369-411b-b771-d5654c0f56d3;Screen5_My_Tickets.png;https://manjusuthar.atlassian.net/rest/api/3/attachment/content/10006,{},,0|i0004a:,NCH Sprint 2 (sample plan) 2,,3.0,,,10034,NCH-2,Support Tickets,To Do,03/Nov/26 5:08 PM
+US-08: Raise a support ticket,NCH-16,10048,Story,To Do,NCH,Northbridge Client Hub,software,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,High,,,,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,03/Nov/26 5:08 PM,05/Nov/26 1:21 PM,05/Nov/26 1:22 PM,,,0,Must,"As a Client user, I want to raise a ticket with category, priority and affected service, so that the service desk has complete information the first time.
+
+Acceptance criteria:
+AC1. Given I am logged in, When I open Raise ticket, Then category, priority, affected service, subject and description are required.
+AC2. Given all required fields are filled, When I submit, Then a ticket is created and I see a confirmation with its reference number.
+AC3. Given a required field is missing, When I submit, Then no ticket is created and the missing field is highlighted.
+AC4. Given I add an allowed attachment, When I submit, Then it is attached to the ticket.
+
+Linked: BR-07; FR-10, FR-11. Sample sprint: Sprint 2.
+Requirements package; no system was built.",,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,,,,,,,,05/Nov/26 1:21 PM;b9c764de-8369-411b-b771-d5654c0f56d3;Screen4_Raise_Ticket.png;https://manjusuthar.atlassian.net/rest/api/3/attachment/content/10005,{},,0|i00041:,NCH Sprint 2 (sample plan) 2,,5.0,,,10034,NCH-2,Support Tickets,To Do,03/Nov/26 5:08 PM
+US-07: Complete the sales handover task,NCH-15,10047,Story,To Do,NCH,Northbridge Client Hub,software,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,Medium,,,,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,03/Nov/26 5:08 PM,03/Nov/26 5:41 PM,,,,0,Should,"As a Account Manager, I want to complete a handover task in the portal, so that delivery has all contract details from day one.
+
+Acceptance criteria:
+AC1. Given a contract is signed, When I open the handover task, Then scope, key contacts, service tier and special terms are required.
+AC2. Given a required handover field is empty, When I click Complete, Then the handover is not completed and the field is highlighted.
+AC3. Given the handover is completed, When the Delivery Manager opens the client record, Then the handover details are visible and onboarding tasks can start.
+
+Linked: BR-06; FR-09. Sample sprint: Backlog.
+Requirements package; no system was built.",,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,,,,,,,,,{},,0|i0003z:,,,2.0,,,10033,NCH-1,Client Onboarding,To Do,03/Nov/26 5:08 PM
+US-06: Send automatic reminders,NCH-14,10046,Story,To Do,NCH,Northbridge Client Hub,software,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,Medium,,,,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,03/Nov/26 5:08 PM,03/Nov/26 5:41 PM,,,,0,Should,"As a Delivery Manager, I want automatic reminders sent to clients for pending tasks, so that I do not have to chase clients by email or phone.
+
+Acceptance criteria:
+AC1. Given a client task is due in 2 days (configurable), When the daily check runs, Then a reminder email is sent to the client contact.
+AC2. Given a task is overdue, When the daily check runs, Then a reminder is sent and the task is flagged Overdue to me.
+AC3. Given a task is Done, When the daily check runs, Then no reminder is sent.
+
+Linked: BR-04; FR-08. Sample sprint: Backlog.
+Requirements package; no system was built.",,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,,,,,,,,,{},,0|i0003p:,,,3.0,,,10033,NCH-1,Client Onboarding,To Do,03/Nov/26 5:08 PM
+US-05: See onboarding progress,NCH-13,10045,Story,To Do,NCH,Northbridge Client Hub,software,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,High,,,,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,03/Nov/26 5:08 PM,05/Nov/26 1:19 PM,05/Nov/26 1:19 PM,,,0,Must,"As a Client IT Coordinator, I want to see onboarding progress and pending tasks online, so that I do not have to ask for updates by email or phone.
+
+Acceptance criteria:
+AC1. Given my onboarding has 10 tasks and 4 are Done, When I open the progress page, Then I see 40% complete.
+AC2. Given tasks are pending for me, When I open the progress page, Then they are listed with due dates.
+AC3. Given the delivery team updates a task, When I refresh the page, Then the new status is shown.
+
+Linked: BR-05; FR-07. Sample sprint: Sprint 1.
+Requirements package; no system was built.",,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,,,,,,,,05/Nov/26 1:19 PM;b9c764de-8369-411b-b771-d5654c0f56d3;Screen2_Client_Dashboard.png;https://manjusuthar.atlassian.net/rest/api/3/attachment/content/10001,{},,0|i0003m:,NCH Sprint 1 (sample plan),,3.0,,,10033,NCH-1,Client Onboarding,To Do,03/Nov/26 5:08 PM
+US-04: Create the onboarding checklist automatically,NCH-12,10044,Story,To Do,NCH,Northbridge Client Hub,software,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,High,,,,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,03/Nov/26 5:08 PM,05/Nov/26 1:19 PM,05/Nov/26 1:19 PM,,,0,Must,"As a Delivery Manager, I want a standard checklist created when a client record is created, so that every onboarding follows the same steps.
+
+Acceptance criteria:
+AC1. Given a new client record with a service tier, When it is saved, Then the checklist for that tier is created with tasks, owners and due dates.
+AC2. Given a task has no owner, When I try to mark it Done, Then the system blocks it and asks for an owner.
+AC3. Given I mark a task Done with an owner, When I save, Then the completion date is recorded.
+
+Linked: BR-03; FR-05, FR-06. Sample sprint: Sprint 1.
+Requirements package; no system was built.",,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,,,,,,,,05/Nov/26 1:19 PM;b9c764de-8369-411b-b771-d5654c0f56d3;Screen2_Client_Dashboard.png;https://manjusuthar.atlassian.net/rest/api/3/attachment/content/10002,{},,0|i0003b:,NCH Sprint 1 (sample plan),,5.0,,,10033,NCH-1,Client Onboarding,To Do,03/Nov/26 5:08 PM
+US-03: View one central client record,NCH-11,10043,Story,To Do,NCH,Northbridge Client Hub,software,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,High,,,,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,03/Nov/26 5:08 PM,03/Nov/26 7:00 PM,,,,0,Must,"As a Delivery Manager, I want one client record holding details, contacts, documents and onboarding status, so that I do not have to search email and spreadsheets.
+
+Acceptance criteria:
+AC1. Given a client has submitted the intake form, When I open the client record, Then I see company details, contacts, contract summary and documents on one page.
+AC2. Given I am a client user, When I open client data, Then I see only my own company's record.
+AC3. Given I update a detail, When I save, Then the change date and user are recorded.
+
+Linked: BR-01; FR-01, FR-21, FR-22. Sample sprint: Sprint 1.
+Requirements package; no system was built.",,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,,,,,,,,,{},,0|i0002c:,NCH Sprint 1 (sample plan),,3.0,,,10033,NCH-1,Client Onboarding,To Do,03/Nov/26 5:08 PM
+US-02: Upload onboarding documents,NCH-10,10042,Story,To Do,NCH,Northbridge Client Hub,software,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,High,,,,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,03/Nov/26 5:08 PM,05/Nov/26 1:20 PM,05/Nov/26 1:20 PM,,,0,Must,"As a Client IT Coordinator, I want to upload the required documents in the portal, so that nothing has to be sent by email.
+
+Acceptance criteria:
+AC1. Given a required document is listed, When I upload an allowed file within the size limit, Then it appears in the document list with name, type and upload date.
+AC2. Given a file type is not allowed or the file is too large, When I upload it, Then it is rejected with a clear message.
+AC3. Given required documents are missing, When I submit the intake form, Then I see which documents are missing.
+AC4. Given a document is uploaded, When the Delivery Manager opens the client record, Then they can open it.
+
+Linked: BR-02; FR-04. Sample sprint: Sprint 1.
+Requirements package; no system was built.",,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,,,,,,,,05/Nov/26 1:20 PM;b9c764de-8369-411b-b771-d5654c0f56d3;Screen3_Onboarding_Intake_Form.png;https://manjusuthar.atlassian.net/rest/api/3/attachment/content/10004,{},,0|i0001y:,NCH Sprint 1 (sample plan),,3.0,,,10033,NCH-1,Client Onboarding,To Do,03/Nov/26 5:08 PM
+US-01: Complete the intake form,NCH-9,10041,Story,To Do,NCH,Northbridge Client Hub,software,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,High,,,,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,03/Nov/26 5:08 PM,05/Nov/26 1:20 PM,05/Nov/26 1:20 PM,,,0,Must,"As a Client IT Coordinator, I want to complete one online intake form for my company, so that I do not have to send company details by email.
+
+Acceptance criteria:
+AC1. Given I am logged in as a client user, When I open the onboarding page, Then I see the intake form with required fields marked.
+AC2. Given my contract ID matches a record in the CRM, When I enter it, Then company name, service tier and start date are pre-filled and I can review them.
+AC3. Given a required field is empty, When I click Submit, Then the form is not submitted and the missing fields are highlighted with a message.
+AC4. Given I have not finished, When I click Save draft, Then my entries are saved and I can continue later.
+
+Linked: BR-02, BR-16; FR-02, FR-03. Sample sprint: Sprint 1.
+Requirements package; no system was built.",,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,,,,,,,,05/Nov/26 1:20 PM;b9c764de-8369-411b-b771-d5654c0f56d3;Screen3_Onboarding_Intake_Form.png;https://manjusuthar.atlassian.net/rest/api/3/attachment/content/10003,{},,0|i0001k:,NCH Sprint 1 (sample plan),,5.0,,,10033,NCH-1,Client Onboarding,To Do,03/Nov/26 5:08 PM
+Access and Governance,NCH-4,10036,Epic,To Do,NCH,Northbridge Client Hub,software,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,Medium,,,,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,03/Nov/26 4:41 PM,03/Nov/26 4:41 PM,,,,0,,"Secure access, audit trail and change control. Covers BR-13 and BR-14.",,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,,,,,,,,,{},dark_green,0|i00017:,,,,,,,,,To Do,03/Nov/26 4:41 PM
+Reporting and KPIs,NCH-3,10035,Epic,To Do,NCH,Northbridge Client Hub,software,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,Medium,,,,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,03/Nov/26 4:40 PM,03/Nov/26 4:40 PM,,,,0,,KPI dashboard replacing manual reports. Covers BR-11.,,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,,,,,,,,,{},yellow,0|i0000z:,,,,,,,,,To Do,03/Nov/26 4:40 PM
+Support Tickets,NCH-2,10034,Epic,To Do,NCH,Northbridge Client Hub,software,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,Medium,,,,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,03/Nov/26 4:40 PM,03/Nov/26 4:40 PM,,,,0,,"Raise, track and resolve support requests with SLA control. Covers BR-07 to BR-10 and BR-15.",,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,,,,,,,,,{},yellow,0|i0000y:,,,,,,,,,To Do,03/Nov/26 4:40 PM
+Client Onboarding,NCH-1,10033,Epic,To Do,NCH,Northbridge Client Hub,software,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,Medium,,,,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,03/Nov/26 4:39 PM,03/Nov/26 4:39 PM,,,,0,,"Standard, visible onboarding for new clients. Covers BR-01 to BR-06 and BR-16.",,Manju Suthar,712020:c8c7f198-86ff-4ec4-a789-5b9e80fb1eea,,,,,,,,,,{},yellow,0|i0000p:,,,,,,,,,To Do,03/Nov/26 4:39 PM

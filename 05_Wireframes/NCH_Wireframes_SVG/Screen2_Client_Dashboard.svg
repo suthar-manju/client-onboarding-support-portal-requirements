@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="880" viewBox="0 0 1280 880"><defs><marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#888"/></marker></defs><rect width="1280" height="880" fill="#ffffff"/><text x="20" y="28" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="bold" fill="#1f3864" text-anchor="start" >Screen 2: Client dashboard</text>
+<rect x="20" y="44" width="940" height="796" rx="6" fill="#ffffff" stroke="#9aa5b8" stroke-width="1.5"/>
+<text x="20" y="866" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="normal" fill="#777" text-anchor="start" >Low-fidelity wireframe v1.0 | all names and values are synthetic placeholders | requirements package; no system was built</text>
+<rect x="20" y="44" width="940" height="56" rx="0" fill="#eef1f6" stroke="#9aa5b8" stroke-width="1.2"/>
+<rect x="34" y="56" width="32" height="32" rx="4" fill="#cfd6e4" stroke="#8a96ad" stroke-width="1"/>
+<text x="76" y="77" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f3864" text-anchor="start" >Northbridge Client Hub</text>
+<text x="300" y="77" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f3864" text-anchor="start" >Dashboard</text>
+<line x1="300" y1="86" x2="367.5" y2="86" stroke="#3b5b92" stroke-width="3"/>
+<text x="403.5" y="77" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#555" text-anchor="start" >Onboarding</text>
+<text x="514.5" y="77" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#555" text-anchor="start" >Tickets</text>
+<rect x="770" y="57" width="175" height="30" rx="15" fill="#ffffff" stroke="#9aa5b8" stroke-width="1"/>
+<text x="858" y="77" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#444" text-anchor="middle" >Client user ▾</text>
+<text x="40" y="135" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f3864" text-anchor="start" >Welcome, [Client user]</text>
+<text x="40" y="156" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#777" text-anchor="start" >Sample Client Co (synthetic)</text>
+<rect x="40" y="172" width="900" height="38" rx="5" fill="#fff8e1" stroke="#e0b84d" stroke-width="1.2"/>
+<text x="54" y="196" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#7a5b00" text-anchor="start" >Reminder: 'Upload network diagram' is due in 2 days.</text>
+<circle cx="27" cy="174" r="11" fill="#d9534f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="27" y="178" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" >1</text>
+<rect x="40" y="230" width="440" height="360" rx="8" fill="#ffffff" stroke="#8a96ad" stroke-width="1.4"/>
+<text x="60" y="262" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f3864" text-anchor="start" >Onboarding progress</text>
+<rect x="60" y="280" width="400" height="20" rx="10" fill="#e8ecf3" stroke="#9aa5b8" stroke-width="1"/>
+<rect x="60" y="280" width="160" height="20" rx="10" fill="#6c8ebf" stroke="#6c8ebf" stroke-width="1"/>
+<text x="60" y="322" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#444" text-anchor="start" >4 of 10 tasks done (40%)</text>
+<circle cx="27" cy="232" r="11" fill="#d9534f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="27" y="236" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" >2</text>
+<text x="60" y="358" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#444" text-anchor="start" >Pending tasks</text>
+<rect x="60" y="372" width="400" height="40" rx="4" fill="#f7f8fa" stroke="#d0d5df" stroke-width="1"/>
+<text x="72" y="397" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start" >Upload network diagram</text>
+<text x="310" y="397" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#777" text-anchor="start" >Due 6 Nov</text>
+<text x="380" y="397" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#777" text-anchor="start" >You</text>
+<rect x="60" y="420" width="400" height="40" rx="4" fill="#f7f8fa" stroke="#d0d5df" stroke-width="1"/>
+<text x="72" y="445" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start" >Confirm working hours</text>
+<text x="310" y="445" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#777" text-anchor="start" >Due 8 Nov</text>
+<text x="380" y="445" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#777" text-anchor="start" >You</text>
+<rect x="60" y="468" width="400" height="40" rx="4" fill="#f7f8fa" stroke="#d0d5df" stroke-width="1"/>
+<text x="72" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#222" text-anchor="start" >Review welcome pack</text>
+<text x="310" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#777" text-anchor="start" >Due 10 Nov</text>
+<text x="380" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#777" text-anchor="start" >Delivery team</text>
+<circle cx="47" cy="360" r="11" fill="#d9534f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="47" y="364" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" >3</text>
+<rect x="60" y="544" width="170" height="32" rx="5" fill="#ffffff" stroke="#3b5b92" stroke-width="1.4"/>
+<text x="145.0" y="565.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#3b5b92" text-anchor="middle" >Go to onboarding</text>
+<rect x="500" y="230" width="440" height="360" rx="8" fill="#ffffff" stroke="#8a96ad" stroke-width="1.4"/>
+<text x="520" y="262" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f3864" text-anchor="start" >My tickets</text>
+<rect x="520" y="280" width="94" height="60" rx="5" fill="#f7f8fa" stroke="#c4cad6" stroke-width="1"/>
+<text x="567" y="310" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f3864" text-anchor="middle" >1</text>
+<text x="567" y="330" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="normal" fill="#666" text-anchor="middle" >New</text>
+<rect x="620" y="280" width="94" height="60" rx="5" fill="#f7f8fa" stroke="#c4cad6" stroke-width="1"/>
+<text x="667" y="310" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f3864" text-anchor="middle" >2</text>
+<text x="667" y="330" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="normal" fill="#666" text-anchor="middle" >In progress</text>
+<rect x="720" y="280" width="94" height="60" rx="5" fill="#f7f8fa" stroke="#c4cad6" stroke-width="1"/>
+<text x="767" y="310" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f3864" text-anchor="middle" >1</text>
+<text x="767" y="330" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="normal" fill="#666" text-anchor="middle" >Waiting for you</text>
+<rect x="820" y="280" width="94" height="60" rx="5" fill="#f7f8fa" stroke="#c4cad6" stroke-width="1"/>
+<text x="867" y="310" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f3864" text-anchor="middle" >3</text>
+<text x="867" y="330" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="normal" fill="#666" text-anchor="middle" >Resolved</text>
+<circle cx="507" cy="282" r="11" fill="#d9534f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="507" y="286" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" >4</text>
+<text x="520" y="372" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#444" text-anchor="start" >Recent tickets</text>
+<rect x="520" y="386" width="400" height="40" rx="4" fill="#f7f8fa" stroke="#d0d5df" stroke-width="1"/>
+<text x="530" y="411" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#3b5b92" text-anchor="start" >NCH-T-000012</text>
+<text x="625" y="411" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#222" text-anchor="start" >Email sync issue</text>
+<rect x="800" y="396" width="108" height="20" rx="10" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<text x="854.0" y="410" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#222" text-anchor="middle" >In progress</text>
+<rect x="520" y="434" width="400" height="40" rx="4" fill="#f7f8fa" stroke="#d0d5df" stroke-width="1"/>
+<text x="530" y="459" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#3b5b92" text-anchor="start" >NCH-T-000011</text>
+<text x="625" y="459" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#222" text-anchor="start" >VPN access request</text>
+<rect x="800" y="444" width="108" height="20" rx="10" fill="#e1d5e7" stroke="#9673a6" stroke-width="1"/>
+<text x="854.0" y="458" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#222" text-anchor="middle" >Waiting for client</text>
+<rect x="520" y="482" width="400" height="40" rx="4" fill="#f7f8fa" stroke="#d0d5df" stroke-width="1"/>
+<text x="530" y="507" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#3b5b92" text-anchor="start" >NCH-T-000009</text>
+<text x="625" y="507" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#222" text-anchor="start" >Printer queue stuck</text>
+<rect x="800" y="492" width="108" height="20" rx="10" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="854.0" y="506" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#222" text-anchor="middle" >Resolved</text>
+<rect x="520" y="544" width="150" height="32" rx="5" fill="#3b5b92" stroke="#3b5b92" stroke-width="1.4"/>
+<text x="595.0" y="565.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle" >+ Raise ticket</text>
+<circle cx="685" cy="560" r="11" fill="#d9534f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="685" y="564" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" >5</text>
+<rect x="40" y="612" width="900" height="70" rx="6" fill="#f4f8f1" stroke="#8aa874" stroke-width="1"/>
+<text x="56" y="639" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#3d6b2b" text-anchor="start" >Staff view (not shown here): Delivery Managers see all their clients; Service Desk users see the ticket queue.</text>
+<text x="56" y="661" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#3d6b2b" text-anchor="start" >Client users only ever see their own company's data.</text>
+<circle cx="27" cy="614" r="11" fill="#d9534f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="27" y="618" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle" >6</text>
+<rect x="975" y="44" width="285" height="796" rx="6" fill="#fafafa" stroke="#d0d0d0" stroke-width="1"/>
+<text x="989" y="70" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f3864" text-anchor="start" >Annotations</text>
+<circle cx="997" cy="94" r="10" fill="#d9534f"/>
+<text x="997" y="98" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle" >1</text>
+<text x="1015" y="98" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222" text-anchor="start" >Reminder banner</text>
+<text x="1015" y="114" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#555" text-anchor="start" >FR-08, BR-04, US-06. Pending client</text>
+<text x="1015" y="128" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#555" text-anchor="start" >task is highlighted.</text>
+<circle cx="997" cy="150" r="10" fill="#d9534f"/>
+<text x="997" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle" >2</text>
+<text x="1015" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222" text-anchor="start" >Progress bar</text>
+<text x="1015" y="170" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#555" text-anchor="start" >FR-07, BR-05, US-05 (AC1). Share of</text>
+<text x="1015" y="184" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#555" text-anchor="start" >tasks Done.</text>
+<circle cx="997" cy="206" r="10" fill="#d9534f"/>
+<text x="997" y="210" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle" >3</text>
+<text x="1015" y="210" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222" text-anchor="start" >Pending tasks with due dates</text>
+<text x="1015" y="226" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#555" text-anchor="start" >FR-07, US-05 (AC2). Owner and due</text>
+<text x="1015" y="240" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#555" text-anchor="start" >date shown.</text>
+<circle cx="997" cy="262" r="10" fill="#d9534f"/>
+<text x="997" y="266" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle" >4</text>
+<text x="1015" y="266" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222" text-anchor="start" >Ticket status counts</text>
+<text x="1015" y="282" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#555" text-anchor="start" >FR-12, BR-08, US-09. Sample numbers</text>
+<text x="1015" y="296" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#555" text-anchor="start" >only.</text>
+<circle cx="997" cy="318" r="10" fill="#d9534f"/>
+<text x="997" y="322" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle" >5</text>
+<text x="1015" y="322" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222" text-anchor="start" >Raise ticket button</text>
+<text x="1015" y="338" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#555" text-anchor="start" >FR-10, BR-07, US-08. Opens Screen 4.</text>
+<circle cx="997" cy="360" r="10" fill="#d9534f"/>
+<text x="997" y="364" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle" >6</text>
+<text x="1015" y="364" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#222" text-anchor="start" >Data separation</text>
+<text x="1015" y="380" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#555" text-anchor="start" >FR-21, BRU-03. Company-level access.</text></svg>
