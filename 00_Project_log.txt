@@ -1,0 +1,15 @@
+PROJECT LOG - Client Onboarding and Support Portal (Project 3)
+Requirements package; no system was built. All data is synthetic.
+
+FIRM (fictional)
+Firm: Northbridge IT Services (fictional)
+Size: mid-size IT services company, about 800 employees
+Services: application support, cloud migration, managed services
+Problem: client onboarding done by email and Excel; support requests arrive by email and phone
+Portal name: Northbridge Client Hub
+
+LOG
+2026-11-01 - Phase 0 started (folders, accounts, tools)
+2026-11-02 - Elicitation method: desk research + simulated stakeholder sessions (no real interviews). Real validation is a future step.
+2026-11-02 - Optional upgrade: a 15-minute real call using the question list in 02_Elicitation_Pack.
+2026-11-02 - Phase 1 files saved in 01_Elicitation

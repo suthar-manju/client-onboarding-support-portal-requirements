@@ -1,0 +1,9 @@
+REQUIREMENTS PACKAGE - NO SYSTEM WAS BUILT.
+All company names, client names, people, tickets and data in this project are fictional and synthetic.
+No confidential information from any real organisation is included.
+Firm: Northbridge IT Services (fictional)
+Size: mid-size IT services company, about 800 employees
+Services: application support, cloud migration, managed services
+Problem: client onboarding done by email and Excel; support requests arrive by email and phone
+Portal name: Northbridge Client Hub
+Stakeholder input: based on public industry sources (ITIL, service desk vendor documentation) and simulated stakeholder sessions prepared by the author. Not based on interviews with any real person or organisation.
